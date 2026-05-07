@@ -7,7 +7,7 @@ import os
 import sqlite3
 
 database_name = 'C:\Git\E2O\SqliteDB\E2ODB.sqlite3'
-client = ai.Client(api_key="AIzaSyDrb8FKujjQ0rRFcYcOsVELfRh5Yi0wN5c")
+client = ai.Client(api_key="")
 
 
 
