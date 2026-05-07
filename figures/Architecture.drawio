@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="6KMt-R0OtTQFEG6Ruogt">
+    <mxGraphModel dx="1364" dy="751" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pKSK-wDicPWr2vigv9wp-1" parent="1" style="shape=actor;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="60" width="40" x="380" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="E2O Mini Language Parser" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-3" edge="1" parent="1" source="pKSK-wDicPWr2vigv9wp-1" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pKSK-wDicPWr2vigv9wp-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="420" y="180" as="sourcePoint" />
+            <mxPoint x="470" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-4" connectable="0" parent="pKSK-wDicPWr2vigv9wp-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Natural language query" vertex="1">
+          <mxGeometry relative="1" x="-0.0286" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-9" edge="1" parent="1" source="pKSK-wDicPWr2vigv9wp-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="pKSK-wDicPWr2vigv9wp-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-10" connectable="0" parent="pKSK-wDicPWr2vigv9wp-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="SQL Query" vertex="1">
+          <mxGeometry relative="1" x="-0.2" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Dynamic SQL Generator with PES Scoring Calculations" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-6" edge="1" parent="1" source="pKSK-wDicPWr2vigv9wp-2" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pKSK-wDicPWr2vigv9wp-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="420" y="310" as="sourcePoint" />
+            <mxPoint x="470" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-7" connectable="0" parent="pKSK-wDicPWr2vigv9wp-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Python object containing filters" vertex="1">
+          <mxGeometry relative="1" x="-0.0333" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-12" edge="1" parent="1" source="pKSK-wDicPWr2vigv9wp-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="pKSK-wDicPWr2vigv9wp-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="SQLITE3 Database with Open Data" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-18" edge="1" parent="1" source="pKSK-wDicPWr2vigv9wp-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="pKSK-wDicPWr2vigv9wp-17" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-21" connectable="0" parent="pKSK-wDicPWr2vigv9wp-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;div&gt;Prompt describing PES score&lt;/div&gt;&lt;div&gt;and&lt;/div&gt;&lt;div&gt;results table&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.05" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-19" edge="1" parent="1" source="pKSK-wDicPWr2vigv9wp-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="pKSK-wDicPWr2vigv9wp-14">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="90" y="390" />
+              <mxPoint x="90" y="100" />
+            </Array>
+            <mxPoint x="130" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-20" connectable="0" parent="pKSK-wDicPWr2vigv9wp-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;div&gt;Ranked table of eligible GP&amp;nbsp;&lt;/div&gt;&lt;div&gt;pracitces with PES score&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.05" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-11" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Results Table" vertex="1">
+          <mxGeometry height="60" width="120" x="170" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Gradio UI" vertex="1">
+          <mxGeometry height="60" width="120" x="170" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-22" edge="1" parent="1" source="pKSK-wDicPWr2vigv9wp-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="pKSK-wDicPWr2vigv9wp-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-23" connectable="0" parent="pKSK-wDicPWr2vigv9wp-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="&lt;div&gt;AI summary of results&amp;nbsp;&lt;/div&gt;&lt;div&gt;and&lt;/div&gt;&lt;div&gt;&amp;nbsp;explanation of scoring.&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0667" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Gemini API" vertex="1">
+          <mxGeometry height="60" width="120" x="170" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="pKSK-wDicPWr2vigv9wp-24" edge="1" parent="1" source="pKSK-wDicPWr2vigv9wp-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.15;entryY=0.65;entryDx=0;entryDy=0;entryPerimeter=0;" target="pKSK-wDicPWr2vigv9wp-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

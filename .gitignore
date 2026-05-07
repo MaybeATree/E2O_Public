@@ -1,0 +1,10 @@
+data_processed/Postcode_Mapping.csv
+data_raw/Postcode_Mapping.csv
+SqliteDB/
+*.db
+*.sqlite
+*.sqlite3
+__pycache__
+app/.venv
+data_raw/2024/Postcode_Mapping.csv
+data_processed/2024/Postcode_Mapping.csv

@@ -1,0 +1,1 @@
+{'CONDITION': 'diabetes', 'AGE_MIN': 18, 'AGE_MAX': 65, 'DEPRIVATION_FLAG': True, 'LA': ['E08000025', 'E06000021'], 'K': 25, 'ETHNIC_GROUP': [], 'GENDER': 'female'}

@@ -1,0 +1,6 @@
+1. Find 25 GP practices in England for adult obesity outreach.
+2. Identify 25 practices in Stoke-on-Trent with high type-2 diabetes need.
+3. Top 10 practices in the Birmingham for obesity in adults aged 40 to 70.
+4. Find 25 practices in Stoke-on-Trent and Birmingham for diabetes in women, focusing on deprived areas.
+5. Top 25 practices for diabetes in elderly white patients.
+6. Show me the top 50 practices in the Midlands for adult obesity, prioritising deprived areas.

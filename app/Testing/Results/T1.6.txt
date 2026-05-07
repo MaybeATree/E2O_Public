@@ -1,0 +1,1 @@
+{'CONDITION': 'obesity', 'AGE_MIN': 18, 'AGE_MAX': 65, 'DEPRIVATION_FLAG': True, 'LA': [], 'K': 50, 'ETHNIC_GROUP': [], 'GENDER': 'all'}
